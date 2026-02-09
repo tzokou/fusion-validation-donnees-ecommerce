@@ -1,0 +1,128 @@
+[
+  {
+    "customer_id": "C001",
+    "name": "Client1",
+    "segment": null,
+    "signup_date": "2025-02-18"
+  },
+  {
+    "customer_id": "C002",
+    "name": "Client2",
+    "segment": null,
+    "signup_date": "2025-07-16"
+  },
+  {
+    "customer_id": "C003",
+    "name": "Client3",
+    "segment": null,
+    "signup_date": "2025-04-21"
+  },
+  {
+    "customer_id": "C004",
+    "name": "Client4",
+    "segment": "Premium",
+    "signup_date": "2025-03-21"
+  },
+  {
+    "customer_id": "C005",
+    "name": "Client5",
+    "segment": null,
+    "signup_date": "2025-07-07"
+  },
+  {
+    "customer_id": "C006",
+    "name": "Client6",
+    "segment": null,
+    "signup_date": "2025-02-20"
+  },
+  {
+    "customer_id": "C007",
+    "name": "Client7",
+    "segment": "Premium",
+    "signup_date": "2025-07-06"
+  },
+  {
+    "customer_id": "C008",
+    "name": "Client8",
+    "segment": "Standard",
+    "signup_date": "2025-01-18"
+  },
+  {
+    "customer_id": "C009",
+    "name": "Client9",
+    "segment": null,
+    "signup_date": "2025-07-16"
+  },
+  {
+    "customer_id": "C010",
+    "name": "Client10",
+    "segment": null,
+    "signup_date": "2025-03-10"
+  },
+  {
+    "customer_id": "C011",
+    "name": "Client11",
+    "segment": "Standard",
+    "signup_date": "2025-06-13"
+  },
+  {
+    "customer_id": "C012",
+    "name": "Client12",
+    "segment": "Standard",
+    "signup_date": "2025-04-12"
+  },
+  {
+    "customer_id": "C013",
+    "name": "Client13",
+    "segment": "Standard",
+    "signup_date": "2025-01-14"
+  },
+  {
+    "customer_id": "C014",
+    "name": "Client14",
+    "segment": "Standard",
+    "signup_date": "2025-04-30"
+  },
+  {
+    "customer_id": "C015",
+    "name": "Client15",
+    "segment": "Standard",
+    "signup_date": "2025-04-30"
+  },
+  {
+    "customer_id": "C016",
+    "name": "Client16",
+    "segment": null,
+    "signup_date": "2025-05-03"
+  },
+  {
+    "customer_id": "C017",
+    "name": "Client17",
+    "segment": "Standard",
+    "signup_date": "2025-01-28"
+  },
+  {
+    "customer_id": "C018",
+    "name": "Client18",
+    "segment": null,
+    "signup_date": "2025-01-23"
+  },
+  {
+    "customer_id": "C019",
+    "name": "Client19",
+    "segment": null,
+    "signup_date": "2025-02-23"
+  },
+  {
+    "customer_id": "C020",
+    "name": "Client20",
+    "segment": null,
+    "signup_date": "2025-05-26"
+  },
+  {
+    "customer_id": "C006",
+    "name": "Client6",
+    "segment": null,
+    "signup_date": "2025-02-20"
+  }
+]
